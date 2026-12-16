@@ -1,0 +1,89 @@
+{
+  "TYPES": {
+    "Actor": {
+      "mech": "BattleMech"
+    },
+    "Item": {
+      "weapon": "Weapon",
+      "ammo": "Ammo",
+      "equipment": "Equipment"
+    }
+  },
+  "BT": {
+    "Location": {
+      "hd": "Head",
+      "ct": "Center Torso",
+      "lt": "Left Torso",
+      "rt": "Right Torso",
+      "la": "Left Arm",
+      "ra": "Right Arm",
+      "ll": "Left Leg",
+      "rl": "Right Leg",
+      "cl": "Center Leg",
+      "fll": "Front Left Leg",
+      "frl": "Front Right Leg",
+      "rll": "Rear Left Leg",
+      "rrl": "Rear Right Leg"
+    },
+    "Config": {
+      "biped": "Biped",
+      "quad": "Quad",
+      "tripod": "Tripod",
+      "lam": "LAM",
+      "quadvee": "QuadVee"
+    },
+    "HeatSink": {
+      "single": "single",
+      "double": "double",
+      "clanDouble": "double (Clan)",
+      "laser": "laser",
+      "compact": "compact"
+    },
+    "Import": {
+      "Title": "Import 'Mechs (.mtf)",
+      "Button": "Import .mtf",
+      "Hint": "Pick one or more MegaMek .mtf files (for example from mm-data's data/mekfiles folder).",
+      "Done": "Imported {count} 'Mech(s).",
+      "Error": "Could not import {file}: {error}"
+    },
+    "Sheet": {
+      "MechSheet": "'Mech sheet",
+      "ItemSheet": "Equipment sheet",
+      "Movement": "Movement",
+      "Walk": "Walk",
+      "Run": "Run",
+      "Jump": "Jump",
+      "Pilot": "Pilot",
+      "Gunnery": "Gunnery",
+      "Piloting": "Piloting",
+      "PilotHits": "Hits",
+      "Heat": "Heat",
+      "HeatLevel": "Heat level",
+      "HeatSinks": "Heat sinks",
+      "Dissipation": "Dissipation",
+      "Construction": "Construction",
+      "Engine": "Engine",
+      "Structure": "Structure",
+      "Armor": "Armor",
+      "Rear": "Rear",
+      "Totals": "Armor · Structure",
+      "Weapons": "Weapons",
+      "Weapon": "Weapon",
+      "Loc": "Loc",
+      "Damage": "Damage",
+      "Min": "Min",
+      "Short": "Short",
+      "Medium": "Med",
+      "Long": "Long",
+      "Range": "Range",
+      "Ammo": "Ammo",
+      "Equipment": "Equipment",
+      "Locations": "Locations and criticals",
+      "RepairAll": "Repair all",
+      "Slots": "Slots",
+      "Tonnage": "Tons",
+      "Shots": "Shots",
+      "Destroyed": "Destroyed"
+    }
+  }
+}

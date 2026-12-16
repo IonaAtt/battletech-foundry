@@ -1,0 +1,20 @@
+<div class="bt-item-sheet">
+  <header class="bt-header">
+    <img class="profile" src="{{item.img}}" data-action="editImage" data-edit="img" alt="{{item.name}}" width="48" height="48">
+    <input class="bt-name" type="text" name="name" value="{{item.name}}">
+  </header>
+  <div class="bt-row"><span>{{localize "BT.Sheet.Loc"}}</span><span class="bt-value">{{locationLabel}}{{#if system.rear}} (R){{/if}}</span></div>
+  <div class="bt-row"><span>{{localize "BT.Sheet.Slots"}}</span><span class="bt-value">{{system.slots}}</span></div>
+  <div class="bt-row"><span>{{localize "BT.Sheet.Tonnage"}}</span><span class="bt-value">{{system.tonnage}}</span></div>
+  {{#if (eq item.type "weapon")}}
+  <div class="bt-row"><span>{{localize "BT.Sheet.Heat"}}</span><input type="number" name="system.heat" value="{{system.heat}}"></div>
+  <div class="bt-row"><span>{{localize "BT.Sheet.Damage"}}</span><span class="bt-value">{{system.damageLabel}}</span></div>
+  <div class="bt-row"><span>{{localize "BT.Sheet.Range"}}</span>
+    <span class="bt-value">{{system.range.minimum}} / {{system.range.short}} / {{system.range.medium}} / {{system.range.long}}</span></div>
+  {{/if}}
+  {{#if (eq item.type "ammo")}}
+  <div class="bt-row"><span>{{localize "BT.Sheet.Shots"}}</span>
+    <span><input type="number" name="system.shots.value" value="{{system.shots.value}}" min="0"> / {{system.shots.max}}</span></div>
+  {{/if}}
+  <div class="bt-row"><span>{{localize "BT.Sheet.Destroyed"}}</span><input type="checkbox" name="system.destroyed" {{checked system.destroyed}}></div>
+</div>

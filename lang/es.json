@@ -1,0 +1,89 @@
+{
+  "TYPES": {
+    "Actor": {
+      "mech": "BattleMech"
+    },
+    "Item": {
+      "weapon": "Arma",
+      "ammo": "Munición",
+      "equipment": "Equipo"
+    }
+  },
+  "BT": {
+    "Location": {
+      "hd": "Cabeza",
+      "ct": "Torso central",
+      "lt": "Torso izquierdo",
+      "rt": "Torso derecho",
+      "la": "Brazo izquierdo",
+      "ra": "Brazo derecho",
+      "ll": "Pierna izquierda",
+      "rl": "Pierna derecha",
+      "cl": "Pierna central",
+      "fll": "Pierna delantera izq.",
+      "frl": "Pierna delantera der.",
+      "rll": "Pierna trasera izq.",
+      "rrl": "Pierna trasera der."
+    },
+    "Config": {
+      "biped": "Bípedo",
+      "quad": "Cuadrúpedo",
+      "tripod": "Trípode",
+      "lam": "LAM",
+      "quadvee": "QuadVee"
+    },
+    "HeatSink": {
+      "single": "simples",
+      "double": "dobles",
+      "clanDouble": "dobles (Clan)",
+      "laser": "láser",
+      "compact": "compactos"
+    },
+    "Import": {
+      "Title": "Importar 'Mechs (.mtf)",
+      "Button": "Importar .mtf",
+      "Hint": "Elige uno o varios archivos .mtf de MegaMek (por ejemplo, de la carpeta data/mekfiles de mm-data).",
+      "Done": "{count} 'Mech(s) importado(s).",
+      "Error": "No se pudo importar {file}: {error}"
+    },
+    "Sheet": {
+      "MechSheet": "Hoja de 'Mech",
+      "ItemSheet": "Ficha de equipo",
+      "Movement": "Movimiento",
+      "Walk": "Andar",
+      "Run": "Correr",
+      "Jump": "Saltar",
+      "Pilot": "Piloto",
+      "Gunnery": "Artillería",
+      "Piloting": "Pilotaje",
+      "PilotHits": "Heridas",
+      "Heat": "Calor",
+      "HeatLevel": "Nivel de calor",
+      "HeatSinks": "Radiadores",
+      "Dissipation": "Disipación",
+      "Construction": "Construcción",
+      "Engine": "Motor",
+      "Structure": "Estructura",
+      "Armor": "Blindaje",
+      "Rear": "Trasero",
+      "Totals": "Blindaje · Estructura",
+      "Weapons": "Armas",
+      "Weapon": "Arma",
+      "Loc": "Loc.",
+      "Damage": "Daño",
+      "Min": "Mín",
+      "Short": "Corto",
+      "Medium": "Medio",
+      "Long": "Largo",
+      "Range": "Alcance",
+      "Ammo": "Munición",
+      "Equipment": "Equipo",
+      "Locations": "Localizaciones y críticos",
+      "RepairAll": "Reparar todo",
+      "Slots": "Espacios",
+      "Tonnage": "Toneladas",
+      "Shots": "Disparos",
+      "Destroyed": "Destruido"
+    }
+  }
+}
