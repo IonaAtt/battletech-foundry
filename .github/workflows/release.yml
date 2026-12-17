@@ -1,10 +1,11 @@
-# Builds the installable zip and attaches it, with system.json, to each GitHub release.
+# When a version tag (v0.1.0, v0.2.0...) is pushed, builds the installable zip and
+# publishes a GitHub release with it and system.json.
 # The Forge / Foundry install URL: https://github.com/<owner>/<repo>/releases/latest/download/system.json
 name: Release
 
 on:
-  release:
-    types: [published]
+  push:
+    tags: ["v*"]
 
 permissions:
   contents: write
@@ -17,7 +18,7 @@ jobs:
 
       - name: Set version, manifest and download URLs in system.json
         env:
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.ref_name }}
           REPO: ${{ github.repository }}
         run: |
           VERSION="${TAG#v}"
@@ -35,8 +36,15 @@ jobs:
           cp -r system.json module templates styles lang data LICENSE README.md build/battletech-unofficial/
           cd build && zip -r ../battletech-unofficial.zip battletech-unofficial
 
-      - name: Attach files to the release
+      - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.event.release.tag_name }}
-        run: gh release upload "$TAG" battletech-unofficial.zip system.json --clobber
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" battletech-unofficial.zip system.json --clobber
+          else
+            gh release create "$TAG" battletech-unofficial.zip system.json \
+              --title "$TAG" \
+              --notes "Manifest URL: https://github.com/${{ github.repository }}/releases/latest/download/system.json"
+          fi
