@@ -23,6 +23,14 @@ Sistema de juego **no oficial** y gratuito de BattleTech Classic para Foundry VT
 
 Los archivos `.mtf` están en [MegaMek/mm-data](https://github.com/MegaMek/mm-data), en `data/mekfiles/meks/`.
 
+## Instalar desde The Forge o Foundry
+
+Usa esta URL de manifiesto: `https://github.com/IonaAtt/battletech-foundry/releases/latest/download/system.json`
+
+## Publicar una versión nueva
+
+Cambia `version` en `system.json` y súbelo a `main`. La acción de GitHub crea la versión con el zip.
+
 ## Desarrollo
 
 - `node tests/parse-corpus.mjs <carpeta con .mtf>`: comprueba el lector con todos los 'Mechs.
