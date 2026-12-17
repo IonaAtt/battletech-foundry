@@ -50,14 +50,14 @@ export class MechSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const weapons = actor.items.filter((i) => i.type === "weapon").map((i) => ({
       id: i.id,
       name: i.name,
-      location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location),
-      ...i.system
+      ...i.system,
+      location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location)
     }));
     const ammo = actor.items.filter((i) => i.type === "ammo").map((i) => ({
-      id: i.id, name: i.name, location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location), ...i.system
+      id: i.id, name: i.name, ...i.system, location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location)
     }));
     const equipment = actor.items.filter((i) => i.type === "equipment").map((i) => ({
-      id: i.id, name: i.name, location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location), ...i.system
+      id: i.id, name: i.name, ...i.system, location: game.i18n.localize(BT.locations[i.system.location] ?? i.system.location)
     }));
 
     return Object.assign(context, {

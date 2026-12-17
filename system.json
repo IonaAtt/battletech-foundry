@@ -2,7 +2,7 @@
   "id": "battletech-unofficial",
   "title": "BattleTech (no oficial / unofficial)",
   "description": "Sistema no oficial de BattleTech Classic para Foundry VTT: hojas de 'Mech e importador de archivos .mtf de MegaMek. Unofficial fan-made BattleTech system; not affiliated with or endorsed by Topps, Catalyst Game Labs or Microsoft.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"

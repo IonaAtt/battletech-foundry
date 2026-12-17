@@ -30,3 +30,4 @@
 .battletech .bt-slots li.slot-ammo { color: #b45309; }
 .battletech .bt-slots li.hit { text-decoration: line-through; color: #b91c1c; }
 .sidebar-tab .header-actions .bt-import-mtf { flex: 1 1 100%; }
+.battletech.mech-sheet .window-content, .battletech.item-sheet .window-content { overflow-y: auto; }

@@ -51,7 +51,7 @@
         {{#each weapons}}
         <tr class="{{#if destroyed}}destroyed{{/if}}">
           <td><a data-action="openItem" data-item-id="{{id}}">{{name}}</a></td>
-          <td>{{location}}</td><td>{{heat}}</td><td>{{damageLabel}}</td>
+          <td>{{location}}{{#if rear}} (R){{/if}}</td><td>{{heat}}</td><td>{{damageLabel}}</td>
           <td>{{#if range.minimum}}{{range.minimum}}{{else}}—{{/if}}</td>
           <td>{{range.short}}</td><td>{{range.medium}}</td><td>{{range.long}}</td>
         </tr>
@@ -100,7 +100,7 @@
         <ol class="bt-slots">
           {{#each slots}}
           <li class="{{cssKind}} {{#if hit}}hit{{/if}}" data-action="toggleCrit" data-location="{{../key}}" data-index="{{index}}">
-            {{label}}{{#if rear}} (R){{/if}}
+            {{label}}{{#if rear}}{{#unless itemId}} (R){{/unless}}{{/if}}
           </li>
           {{/each}}
         </ol>
